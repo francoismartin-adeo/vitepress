@@ -26,7 +26,7 @@ title: AI Content Studio
 - [Schéma de base de données](./architecture/database/schema.md)
 - Description des services/modules
 - [Authentification et autorisations](./architecture/auth.md)
-- [Nos ADR](./architecture/decisions/decicions.md)
+- [Nos ADR](./architecture/ADR/decicions.md)
 - Patterns utilisés
 
 ## :package: Déploiement & Production
