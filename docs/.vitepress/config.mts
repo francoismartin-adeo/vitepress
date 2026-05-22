@@ -5,6 +5,7 @@ import { withMermaid } from "vitepress-plugin-mermaid";
 export default withMermaid({
   title: "Digital Assets Documentation",
   description: "A VitePress Site",
+  base: "/vitepress/",
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: [
